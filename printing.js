@@ -25,3 +25,10 @@ score++
 console.log(score);
 console.log(--score);
 
+let balance = 543;
+let anotherBalance= new Number(54);
+
+// use typeof method to identify the datatype of variable
+
+console.log(anotherBalance);
+console.log(typeof(anotherBalance));
