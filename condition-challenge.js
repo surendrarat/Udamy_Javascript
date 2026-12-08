@@ -13,3 +13,12 @@ else {
 
 // challenge 2- checking if a string is equal to another string
 
+const str="microlevel";
+const str2="macrolevel";
+
+if(str==str2){
+  console.log("both string are equal ");
+}
+else{
+  console.log("string are not equal to each other");
+}
