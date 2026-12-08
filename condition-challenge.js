@@ -22,3 +22,14 @@ if(str==str2){
 else{
   console.log("string are not equal to each other");
 }
+
+
+// checking if a variable is a number or not.
+let vari=43;
+
+if(typeof vari==='number'){
+  console.log("it is a number");
+}
+ else{
+  console.log("it is not a number");
+ }
