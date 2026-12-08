@@ -44,3 +44,16 @@ if(value){
     console.log("value is false");
   }
 
+// checking if an array is empty or not
+
+let collectItem=[3,4,54];
+
+console.log(collectItem);
+
+
+  if (collectItem.length==0) {
+    console.log("array is empty ")
+  } else{
+    console.log("array is not empty");
+    
+  }
