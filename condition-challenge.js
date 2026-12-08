@@ -33,3 +33,14 @@ if(typeof vari==='number'){
  else{
   console.log("it is not a number");
  }
+
+
+let value=false;
+if(value){
+  console.log("value is ture");
+  
+} else
+  {
+    console.log("value is false");
+  }
+
