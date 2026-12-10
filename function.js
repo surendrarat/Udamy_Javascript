@@ -16,4 +16,10 @@ function orderTea(teaType){
 
 console.log(maket);
 
-//
+//arrow function -- have it's own integrity 
+// () =>{} unnamed function 
+let calculateTotal= (price , quantity) => {
+  return price*quantity;
+}
+let totalCost=calculateTotal(400,5);
+console.log(totalCost);
