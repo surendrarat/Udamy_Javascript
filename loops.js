@@ -39,4 +39,28 @@ do {
   i++;
 } while (i<=3);
 
-console.log(num);
+// console.log(num);
+
+
+let arr1=[2,4,6,8,10,12];
+let multipliedNumber=[];
+
+
+for (let i = 0; i <arr1.length; i++) {
+   takeNumber=arr1[i]*2;
+   multipliedNumber.push(takeNumber);
+}
+// console.log(multipliedNumber);
+
+
+let cities=["paris","New York","Tokyo","London"];
+let element;
+let citiList=[];
+
+for (let i = 0; i < cities.length; i++) {
+  const element = cities[i];
+    citiList.push(element);
+  
+}
+console.log(citiList);
+
