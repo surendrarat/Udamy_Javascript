@@ -21,22 +21,22 @@ while(a>=0){
 console.log(countdown);
 
 
-let teaCollection=[];
-let tea;
+// let teaCollection=[];
+// let tea;
 
+// do {
+//    tea =prompt(`enter your favorite tea(type stop to finish)`);
+//    if (tea!=="stop") {
+//     teaCollection.push(tea);
+//    }
+// } while (tea!=="stop");
+
+
+let i=1
+let num=0;
 do {
-   tea =prompt(`enter your favorite tea(type stop to finish)`);
-   if (tea!=="stop") {
-    teaCollection.push(tea);
-   }
-} while (tea!=="stop");
+  num+=i;
+  i++;
+} while (i<=3);
 
-
-let num=0
-let total;
-do {
-  num=num+1;
-  num++;
-} while (num<=3);
-total=num;
-console.log(total);
+console.log(num);
